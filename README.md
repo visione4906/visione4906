@@ -104,12 +104,12 @@ runs the whole chain: seed title, written script, narration, word-level timing,
 generated images, assembly, then a scheduled upload. Progress is stored at each step,
 so a failure resumes where it stopped instead of starting over.
 
-Nothing publishes silently. Every video is sent to me on Telegram with the slot it is
-scheduled for, and I can cancel it before it goes out. A single bad title is a strike
-against the channel, and that is the one step worth keeping a person on.
+Every video was sent to me on Telegram with the slot it was scheduled for, and I could
+kill it before it went out. A single bad title is a strike against a channel, and that
+is the one step worth keeping a person on.
 
-Six scheduled tasks run it, all confirmed active on 2 August 2026, and it has
-published real videos to a real channel.
+Six scheduled tasks ran it unattended from May to August 2026, publishing 144 videos to
+a real channel before I switched it off.
 
 ## Skin
 
