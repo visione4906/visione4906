@@ -13,7 +13,7 @@ message it the way a customer would, and read what comes back. Nothing is script
 
 ### What is here
 
-- **[A live service that answers for small businesses](#a-live-service-that-answers-for-small-businesses).** Running unattended on scheduled jobs.
+- **[A live service that answers for small businesses](#a-live-service-that-answers-for-small-businesses).** Running unattended on scheduled jobs. The code is private, so [the architecture is public instead](https://github.com/visione4906/consentleads-architecture).
 - **[claimcheck](#claimcheck).** Verifies a document against the code it describes, and fails the build when it lies.
 - **[Testing the failures that stay quiet](#testing-the-failures-that-stay-quiet).** How the service above avoids breaking without anyone noticing.
 - **[A video pipeline, and the fork that proved it](#a-video-pipeline-and-the-fork-that-proved-it).** Script to upload, on a schedule.
@@ -25,7 +25,10 @@ message it the way a customer would, and read what comes back. Nothing is script
 ## A live service that answers for small businesses
 
 Live at [demo.consentleads.uk](https://demo.consentleads.uk). The code is private; it
-runs the business.
+runs the business, so the engine diagram is public in its place:
+[consentleads-architecture](https://github.com/visione4906/consentleads-architecture)
+carries the route and module counts, the single suppression gate, the idempotent
+Stripe path, and the five decisions that hold it up.
 
 A service business that misses an enquiry usually loses it. The customer books
 whoever answers first, and out of hours that is nobody. This answers straight away,
