@@ -6,14 +6,15 @@ point where a mistake would be public.
 Python, FastAPI, Anthropic Claude, TypeScript, Next.js, SQLite, Oracle Cloud ARM,
 Cloudflare. Based in the UK.
 
-**[demo.consentleads.uk](https://demo.consentleads.uk) is live.** Pick a sector,
-message it the way a customer would, and read what comes back. Nothing is scripted.
+**[demo.consentleads.uk](https://demo.consentleads.uk) is live.** Pick a sector and
+message it the way a customer would. The reply chat is paused for now; the page
+itself is up.
 
 ---
 
 ### What is here
 
-- **[A live service that answers for small businesses](#a-live-service-that-answers-for-small-businesses).** Running unattended on scheduled jobs. The code is private, so [the architecture is public instead](https://github.com/visione4906/consentleads-architecture).
+- **[A service that answered for small businesses](#a-service-that-answered-for-small-businesses).** It ran unattended on scheduled jobs until September 2026, and the demo stays live. The code is private, so [the architecture is public instead](https://github.com/visione4906/consentleads-architecture).
 - **[claimcheck](#claimcheck).** Verifies a document against the code it describes, and fails the build when it lies.
 - **[Testing the failures that stay quiet](#testing-the-failures-that-stay-quiet).** How the service above avoids breaking without anyone noticing.
 - **[A video pipeline, and the fork that proved it](#a-video-pipeline-and-the-fork-that-proved-it).** Script to upload, on a schedule.
@@ -22,10 +23,10 @@ message it the way a customer would, and read what comes back. Nothing is script
 
 ---
 
-## A live service that answers for small businesses
+## A service that answered for small businesses
 
-Live at [demo.consentleads.uk](https://demo.consentleads.uk). The code is private; it
-runs the business, so the engine diagram is public in its place:
+The demo is live at [demo.consentleads.uk](https://demo.consentleads.uk). The code is
+private, so the engine diagram is public in its place:
 [consentleads-architecture](https://github.com/visione4906/consentleads-architecture)
 carries the route and module counts, the single suppression gate, the idempotent
 Stripe path, and the five decisions that hold it up.
@@ -49,9 +50,10 @@ list that every later send checks.
 
 It is built multi-tenant. It sits on a
 free-tier ARM box behind a Cloudflare tunnel, and the health check answered in 0.16
-seconds on 2 August 2026. Scheduled jobs keep it running without supervision: reply
-triage six times a day, bounce handling, deliverability reporting, a nurture sequence,
-a monthly unit-economics run, and a watchdog every fifteen minutes.
+seconds on 2 August 2026. While the service ran, scheduled jobs kept it going without
+supervision: reply triage six times a day, bounce handling, deliverability reporting,
+a nurture sequence, a monthly unit-economics run, and a watchdog every fifteen minutes.
+The service was wound down in September 2026; the demo is what stays live.
 
 ## claimcheck
 
